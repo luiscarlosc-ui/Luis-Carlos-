@@ -1,0 +1,6 @@
+{
+  "name": "GasSafe Monitor",
+  "description": "Sistema de monitoreo en tiempo real para detección de fugas de gas mediante sensores de flujo Hall. Incluye alertas inmediatas y acceso rápido a servicios de emergencia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
